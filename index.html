@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Home Control Panel 🏠</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 164</span>
+            <h1>🏠 SMART HOME CONTROL</h1>
+            <p>Panel kontrol interaktif untuk menyalakan perangkat rumah pintar!</p>
+        </header>
+
+        <!-- Daftar Perangkat / Devices Grid -->
+        <div class="devices-grid">
+            <!-- Perangkat 1: Lampu -->
+            <div class="device-card" id="device-lamp">
+                <div class="device-icon">💡</div>
+                <div class="device-info">
+                    <h3>Lampu Utama</h3>
+                    <span id="status-lamp" class="status-off">Mati</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="toggle-lamp">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- Perangkat 2: AC -->
+            <div class="device-card" id="device-ac">
+                <div class="device-icon">❄️</div>
+                <div class="device-info">
+                    <h3>AC Ruang Tamu</h3>
+                    <span id="status-ac" class="status-off">Mati (24°C)</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="toggle-ac">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- Perangkat 3: TV -->
+            <div class="device-card" id="device-tv">
+                <div class="device-icon">📺</div>
+                <div class="device-info">
+                    <h3>Smart TV</h3>
+                    <span id="status-tv" class="status-off">Standby</span>
+                </div>
+                <label class="switch">
+                    <input type="checkbox" id="toggle-tv">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+
+        <!-- Master Status Footer -->
+        <footer class="master-footer">
+            <span id="master-status">Semua perangkat dalam keadaan mati. 🌙</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
